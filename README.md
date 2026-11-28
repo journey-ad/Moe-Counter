@@ -231,6 +231,10 @@
 
 ![rule34](https://count.getloli.com/@demo?theme=rule34)
 
+##### shimeji
+
+![shimeji](https://count.getloli.com/@demo?theme=shimeji)
+
 ##### shimmie2
 
 ![shimmie2](https://count.getloli.com/@demo?theme=shimmie2)
